@@ -1,6 +1,5 @@
-function sayHello() {
-    const name = document.getElementById("fname").value;
+document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
 
-    document.getElementById("result").textContent =
-        "Hello, " + name + "!";
-}
+    alert("Thank you for submitting the form!");
+});
